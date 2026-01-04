@@ -1,0 +1,4 @@
+Algoritma KNN
+visualisasi data : matplotlib, seaborn
+preprocessing : StandardScaler, OneHotEncoder, OrdinalEncoder, LabelEncoder
+Simpan model : joblib
